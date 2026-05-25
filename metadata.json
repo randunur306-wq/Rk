@@ -1,0 +1,6 @@
+{
+  "name": "M Chat",
+  "description": "A premium modern real-time messaging application inspired by WhatsApp, featuring interactive chat simulation powered by Gemini API, media messages, status stories, call logging, and settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
